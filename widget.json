@@ -1,0 +1,9 @@
+{
+  "name": "end4-pC Media 1x1",
+  "description": "Compact album-art media controls ported from end4-pC.",
+  "version": "1.0.0",
+  "author": "midplays09",
+  "category": "Media",
+  "icon": "music_note",
+  "component": "main.qml"
+}
